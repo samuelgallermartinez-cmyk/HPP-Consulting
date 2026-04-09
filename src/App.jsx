@@ -75,8 +75,15 @@ export default function HPPConsultWebsite() {
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28 relative">
           <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div>
-              <div className="inline-flex items-center rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1 text-sm font-medium text-cyan-200">
-                HPP CONSULT
+              <div className="flex items-center gap-4">
+                <img
+                  src="/logo.png"
+                  alt="HPP Consult Logo"
+                  className="h-12 w-auto"
+                />
+                <div className="inline-flex items-center rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1 text-sm font-medium text-cyan-200">
+                  HPP CONSULT
+                </div>
               </div>
               <h1 className="mt-6 max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
                 Technical consulting for High-Pressure Processing operations.
